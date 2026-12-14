@@ -1,6 +1,6 @@
 import boto3
 
-ec2 = boto3.resource('ec2', region_name='ap-south-1')
+ec2 = boto3.resource('ec2', region_name='ap-south')
 
 instances = ec2.create_instances(
     ImageId='ami-xxxxxxxx',
